@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609462678587",
+    "project_id": "hobbies-tracker",
+    "storage_bucket": "hobbies-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609462678587:android:c6e4e6364cee8433f0181e",
+        "android_client_info": {
+          "package_name": "com.example.habbit_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDylZjjJSJ9yOnuKWKv7JtBRfo6N1E9GGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
